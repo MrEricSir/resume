@@ -18,7 +18,7 @@
   duration: Oct 2024 &mdash; March 2026
   summary: "<p>Tech stack: Claude Code, Google Cloud Platform, Github Actions, TypeScript, React, Python, OpenCV, Tauri, Qt, C++</p>
 <ul style=\"list-style-type: '» ';\">
-<li><b><a href=\"https://cardo-podcast.github.io/\">Cardo podcast client</a>:</b> Became the maintainer of on an open source podcast client using React and TypeScript hosted in a multi-platform Tauri process. (https://cardo-podcast.github.io/)
+<li><b><a href=\"https://cardo-podcast.github.io/\">Cardo podcast client</a>:</b> Became the maintainer of an open source podcast client using React and TypeScript hosted in a multi-platform Tauri process. (https://cardo-podcast.github.io/)
 <li><b><a href=\"https://munimet.ro\">munimet.ro</a>:</b> Real time transit alert webapp for SF's Muni subway using OpenCV (https://munimet.ro)
 <li><b><a href=\"https://americas-trains-592283566398.us-central1.run.app/\">Americas Trains</a>:</b> Built a webapp showing current locations of passenger trains across North America (https://americas-trains-592283566398.us-central1.run.app/)
 </ul>
@@ -30,8 +30,8 @@
   summary: "<p>Tech stack: Qt/QML, JavaScript, C++, Boost, RESTful frontend, embedded Linux</p>
 <ul style=\"list-style-type: '» ';\">
 <li><b>Frontend Development:</b> Created new product features for Origin wood carving tool in JavaScript, C++, and Qt/QML.
-<li><b>Monetization & Extensions:</b> Engineered UI and high level product logic for a paid extension to the product.
-<li><b>Hardware-Aware Logic:</b> Designed resilient trial-tracking logic to ensure accurate expiration even in cases of hardware failure (dead onboard CMOS battery.)
+<li><b>Monetization & Extensions:</b> Engineered UI and high level product logic for the product's first paid extension.
+<li><b>Hardware-Aware Logic:</b> Designed resilient trial-tracking logic to ensure accurate expiration even in cases of hardware failure (dead onboard CMOS battery).
 <li><b>QA Automation:</b>  Crafted reliable, repeatable automated tests to catch regressions prior to manual testing.
 </ul>
 "
@@ -76,6 +76,6 @@
   summary: "<p>Tech stack: C++, Java, Swing, Windows, ActiveX, DLL injection, Linux, TeamCity, Scrum</p>
 <ul style=\"list-style-type: '» ';\">
 <li><b>Reverse Engineering:</b> Enhanced company’s core product, a multi-platform security compliance suite written in C++.
-<li><b>Team Lead Engineer:</b> Led projects including Windows sandboxing application and deployment implementation of security compliance suite with Java-based UI and multiple endpoint deployment option.
+<li><b>Team Lead Engineer:</b> Led projects including Windows sandboxing application and deployment implementation of security compliance suite with Java-based UI and multiple endpoint deployment options.
 </ul>
 "
