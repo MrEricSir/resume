@@ -5,24 +5,22 @@
   duration: April 2026 &mdash; November 2026
   summary: "<p>Tech stack: Python, React, Claude Code, Google Cloud Platform, Postgres</p>
 <ul style=\"list-style-type: '» ';\">
-<li><b>Payment Automation:</b> Researched and built customer invoice pipeline to accept payments via Mercury.
-<li><b>DevEx:</b> Reduced setup time to about an hour for new development environments.
+<li><b>Payment Automation:</b> Created customer order and invoice backend from 0→1.
+<li><b>Customer support chatbot:</b> Rebuilt chatbot prototype to provide insights to customers via a RAG pipeline.
 <li><b>AI-Assisted Development:</b> Developed, diagnosed, and maintained a rapidly growing full stack feature set via Claude Code and CodeRabbit.
-<li><b>Backend:</b> Expanded the feature set of the public API to support full order flow, user types, and AI customer service chatbot. Added email notifications via Resend.
-<li><b>Database Automation:</b> Instrumented a database migration system designed to function locally as well as in demo/staging/production backends.
-<li><b>Marketing Website:</b> Designed new marketing website in under an hour. Deployed a week later with finalized copy, licensed assets, and AI-friendly SEO.
-<li><b>Trade Show Marketing:</b> Captured audience attention with product demos and custom-designed booth swag.
+<li><b>Database Migrations:</b> Instrumented a database migration system designed to function locally as well as in demo/staging/production backends.
+<li><b>DevEx:</b> Created an alerting system; automated engineering onboarding.
+<li><b>Marketing:</b> Designed marketing website with licensed assets and AI-friendly SEO. Captured trade show attention with product demo video and custom-designed booth swag.
 </ul>
 "
 
 - company: Career sabbatical, independent projects
   duration: Oct 2024 &mdash; March 2026
-  summary: "<p>Tech stack: Claude Code, Google Cloud Platform, TypeScript, React, Python, OpenCV, Tauri, Qt, C++</p>
+  summary: "<p>Tech stack: Claude Code, Google Cloud Platform, Github Actions, TypeScript, React, Python, OpenCV, Tauri, Qt, C++</p>
 <ul style=\"list-style-type: '» ';\">
-<li><b>Modern Stack Architecture:</b> Collaborated on an open source podcast client using React and TypeScript hosted in a multi-platform Tauri process.
-<li><b>AI-Assisted Development:</b> Used Claude Code for rapid prototyping, diagnosing bugs, and crafting unit tests.
-<li><b>Google Cloud Platform:</b> Managed deployments on Google Cloud Platform (GCP) with scalable Cloud Run jobs.
-<li><b>DevOps and CI/CD Automation:</b> Built and maintained build validation and automated unit testing with GitHub Actions.
+<li><b><a href=\"https://cardo-podcast.github.io/\">Cardo podcast client</a>:</b> Became the maintainer of on an open source podcast client using React and TypeScript hosted in a multi-platform Tauri process. (https://cardo-podcast.github.io/)
+<li><b><a href=\"https://munimet.ro\">munimet.ro</a>:</b> Real time transit alert webapp for SF's Muni subway using OpenCV (https://munimet.ro)
+<li><b><a href=\"https://americas-trains-592283566398.us-central1.run.app/\">Americas Trains</a>:</b> Built a webapp showing current locations of passenger trains across North America (https://americas-trains-592283566398.us-central1.run.app/)
 </ul>
 "
 
